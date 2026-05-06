@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Wise Choice Dryer Vent Cleaning - Dryer Vent Cleaning News</title>
+    <link>https://{username}.github.io/{repo}</link>
+    <description>Latest dryer vent cleaning news and tips from Wise Choice Dryer Vent Cleaning in Beverly Hills, CA.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 06 May 2026 09:10:32 GMT</lastBuildDate>
+    <atom:link href="https://{username}.github.io/{repo}/feed.xml" rel="self" type="application/rss+xml"/>
+    <managingEditor>info@wisechoicedryerventcleaning.com (Wise Choice Dryer Vent Cleaning)</managingEditor>
+    <webMaster>info@wisechoicedryerventcleaning.com (Wise Choice Dryer Vent Cleaning)</webMaster>
+    
+  </channel>
+</rss>
